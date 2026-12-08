@@ -1,0 +1,68 @@
+import {
+  BadgeCheck,
+  BrainCircuit,
+  Building,
+  CodeXml,
+  Cpu,
+  Database,
+  Gem,
+  Globe,
+  Handshake,
+  HeartHandshake,
+  LayoutDashboard,
+  LifeBuoy,
+  Lightbulb,
+  Monitor,
+  MousePointerClick,
+  Palette,
+  PenTool,
+  Plug,
+  Rocket,
+  Search,
+  Server,
+  ShieldCheck,
+  ShoppingCart,
+  Smartphone,
+  Sparkles,
+  Target,
+  TrendingUp,
+  Users,
+} from '@lucide/vue'
+
+/**
+ * Icons referenced by name from the data files (e.g. `icon: 'Globe'`).
+ * Keeping data as plain strings means it can later come from an API/CMS.
+ * Add an entry here when a new icon name is used in data.
+ */
+export const iconRegistry = {
+  BadgeCheck,
+  BrainCircuit,
+  Building,
+  CodeXml,
+  Cpu,
+  Database,
+  Gem,
+  Globe,
+  Handshake,
+  HeartHandshake,
+  LayoutDashboard,
+  LifeBuoy,
+  Lightbulb,
+  Monitor,
+  MousePointerClick,
+  Palette,
+  PenTool,
+  Plug,
+  Rocket,
+  Search,
+  Server,
+  ShieldCheck,
+  ShoppingCart,
+  Smartphone,
+  Sparkles,
+  Target,
+  TrendingUp,
+  Users,
+}
+
+export const resolveIcon = (name) => iconRegistry[name] ?? Sparkles
